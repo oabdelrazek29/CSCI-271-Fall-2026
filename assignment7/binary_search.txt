@@ -1,0 +1,7 @@
+$ ./binary_search
+Enter a number to search for: 77
+77 found at index 6
+
+$ ./binary_search
+Enter a number to search for: 50
+50 not found

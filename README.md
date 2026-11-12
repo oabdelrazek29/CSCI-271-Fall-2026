@@ -1,6 +1,6 @@
 # CSCI 271 Fall 2026
 
-Omar Abdelrazek's C++ programming assignments. Each folder contains the source code, a short explanation, and a screenshot of the program output.
+Omar Abdelrazek's C++ programming assignments. Each folder contains the source code and a short explanation. Output images and written answers are included with the assignments where available.
 
 | Assignment | Topic |
 | --- | --- |
@@ -9,6 +9,9 @@ Omar Abdelrazek's C++ programming assignments. Each folder contains the source c
 | [Assignment 3](assignment3/README.md) | Decision Making and Control Flow |
 | [Assignment 4](assignment4/README.md) | Iteration and Loop Patterns |
 | [Assignment 5](assignment5/README.md) | One-Dimensional Arrays |
+| [Assignment 6](assignment6/README.md) | Arrays, Sorting, and Searching |
+| [Assignment 7](assignment7/README.md) | Array Algorithms and Vectors |
+| [Assignment 8](assignment8/README.md) | Strings and Text Processing |
 
 ## Running a program
 

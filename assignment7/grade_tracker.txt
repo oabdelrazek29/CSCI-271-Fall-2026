@@ -1,0 +1,20 @@
+$ ./grade_tracker
+How many grades? 3
+Enter grade 1: 90
+Enter grade 2: 80
+Enter grade 3: 70
+Grades: 90 80 70
+Count: 3
+Average: 80
+Highest: 90
+
+$ ./grade_tracker
+How many grades? 4
+Enter grade 1: 75
+Enter grade 2: 88
+Enter grade 3: 92
+Enter grade 4: 80
+Grades: 75 88 92 80
+Count: 4
+Average: 83.75
+Highest: 92

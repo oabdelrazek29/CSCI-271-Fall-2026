@@ -1,0 +1,11 @@
+$ ./names
+Search for: Sam
+Found at index 2
+
+$ ./names
+Search for: Jane Green
+Found at index 0
+
+$ ./names
+Search for: Alex
+Not found

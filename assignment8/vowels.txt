@@ -1,0 +1,7 @@
+$ ./vowels
+Enter a sentence: Today is sunny
+Vowels: 4
+
+$ ./vowels
+Enter a sentence: AEIOU and aeiou
+Vowels: 11
