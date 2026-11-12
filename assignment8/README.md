@@ -30,4 +30,3 @@ These images show actual runs in a VS Code-style terminal layout.
 ![names output](names.png)
 
 [Output as text](names.txt)
-

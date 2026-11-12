@@ -30,4 +30,3 @@ These images show actual runs in a VS Code-style terminal layout.
 ![grade_tracker output](grade_tracker.png)
 
 [Output as text](grade_tracker.txt)
-
