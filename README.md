@@ -12,6 +12,7 @@ Omar Abdelrazek's C++ programming assignments. Each folder contains the source c
 | [Assignment 6](assignment6/README.md) | Arrays, Sorting, and Searching |
 | [Assignment 7](assignment7/README.md) | Array Algorithms and Vectors |
 | [Assignment 8](assignment8/README.md) | Strings and Text Processing |
+| [Assignment 9](assignment9/README.md) | File I/O and Pointers |
 
 ## Running a program
 
